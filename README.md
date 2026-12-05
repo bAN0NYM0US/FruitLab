@@ -1,11 +1,6 @@
-# FruitLab
-
-> Built for Homelab, Local AI, & Gaming.
-
 ![FruitLab Banner](https://i.imgur.com/GTYdYXY.png)
 
 # FruitLab
-
 > Turn macOS and iOS/iPadOS into an always-on homelab, local AI node, development workstation, and gaming setup.
 
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon-black?style=flat-square&logo=apple)](https://www.apple.com/mac/)
