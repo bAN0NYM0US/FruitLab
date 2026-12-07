@@ -38,6 +38,20 @@
 
 ---
 
+## Ecosystem & Companion Apps
+
+| Companion App | Platform(s) | Host Service | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Moonlight** | macOS, iOS, iPadOS | Sunshine | Low-latency remote desktop & game streaming |
+| **SwiftServer** | macOS, iOS, iPadOS | OpenSSH Server | System stats monitoring, Docker management, & remote SSH |
+| **Helmarr** | macOS, iOS, iPadOS | *Arr Docker Stack | Media library management and content requests |
+| **Conduit** | macOS, iOS, iPadOS | Open WebUI / Strata | Cross-device synced mobile & desktop LLM chat interface |
+| **Hermes Desktop** | macOS | Hermes Agent | Desktop client for agentic automation workflows |
+| **HermesPilot** | iOS, iPadOS | Hermes Agent | Mobile control & triggers for automation tasks |
+| **Strata** | macOS | LLM | Local LLM engine with RAM and SSD cache for large models |
+
+---
+
 ## Hardware & Architecture
 
 Customize this section with your actual fleet and network layout:
