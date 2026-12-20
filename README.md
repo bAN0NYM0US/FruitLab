@@ -10,6 +10,8 @@
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nW6XkHmd3W)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
+[Project page](https://bAN0NYM0US.github.io/FruitLab/) · [Wiki](https://github.com/bAN0NYM0US/FruitLab/wiki)
+
 ---
 
 ## Table of Contents
