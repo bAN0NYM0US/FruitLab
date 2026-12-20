@@ -70,3 +70,4 @@ Customize this section with your actual fleet and network layout:
                                            ├── Local AI Runtime (Unified Memory / MLX / Ollama)
                                            ├── Coding Stack (Editors, Runtimes, CLI, Git)
                                            └── Gaming (Native macOS, Translation Layers, Streaming)
+```
