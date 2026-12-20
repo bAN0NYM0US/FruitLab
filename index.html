@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FruitLab — Apple hardware, always on</title>
+<meta name="description" content="FruitLab turns macOS and iOS/iPadOS into an always-on homelab, local AI node, development workstation, and gaming setup.">
+<link rel="icon" href="assets/banner.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="./"><span class="fruit" aria-hidden="true">●</span> FruitLab</a>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#pillars">Pillars</a>
+    <a href="#ecosystem">Ecosystem</a>
+    <a href="#architecture">Architecture</a>
+    <a href="https://github.com/bAN0NYM0US/FruitLab/wiki">Wiki</a>
+    <a href="https://github.com/bAN0NYM0US/FruitLab">GitHub</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <img class="banner" src="assets/banner.jpg" alt="FruitLab banner">
+    <p class="kicker">macOS · iOS · iPadOS</p>
+    <h1>FruitLab</h1>
+    <p class="tagline">Turn macOS and iOS/iPadOS into an always-on homelab,
+    local AI node, development workstation, and gaming setup.</p>
+    <div class="hero-cta">
+      <a class="btn btn-blue" href="#overview">See how it fits together</a>
+      <a class="btn btn-ghost" href="https://github.com/bAN0NYM0US/FruitLab/wiki">Read the wiki</a>
+    </div>
+    <p class="badges" aria-label="FruitLab badges">
+      <span class="pill pill-black">macOS · Apple Silicon</span>
+      <span class="pill pill-blue">iOS · Companion &amp; Control</span>
+      <span class="pill pill-amber">Homebrew · Brewfile Ready</span>
+      <span class="pill pill-green">License · MIT</span>
+    </p>
+  </div>
+</section>
+
+<main>
+<section id="overview" class="container">
+  <h2>Overview</h2>
+  <p class="lede"><strong>FruitLab</strong> documents how to get maximum utility out of
+  Apple hardware without fighting the OS. Instead of treating a Mac strictly as a laptop
+  or desktop client, this repository covers running self-hosted services, local inference
+  workloads, containerized/local dev environments, and low-latency game streaming — paired
+  with iPhone and iPad workflows for remote monitoring, control, and on-the-go access.</p>
+</section>
+
+<section id="pillars" class="container">
+  <h2>The four pillars</h2>
+  <div class="grid">
+    <article class="card">
+      <p class="card-tag tag-blue">01</p>
+      <h3>Homelab &amp; Networking</h3>
+      <p>Self-hosted services on an always-on Mac: containers, DNS, backups,
+      and media — reached over your LAN or Tailscale, day and night.</p>
+    </article>
+    <article class="card">
+      <p class="card-tag tag-amber">02</p>
+      <h3>Local AI</h3>
+      <p>Local inference workloads on unified memory — MLX and Ollama runtimes,
+      with RAM- and SSD-cached models served to every device you own.</p>
+    </article>
+    <article class="card">
+      <p class="card-tag tag-blue">03</p>
+      <h3>Coding &amp; DevOps</h3>
+      <p>Editors, runtimes, CLI tooling, and Git — a development workstation
+      that doubles as the server your code runs on.</p>
+    </article>
+    <article class="card">
+      <p class="card-tag tag-amber">04</p>
+      <h3>Gaming &amp; Streaming</h3>
+      <p>Native macOS gaming, translation layers, and low-latency streaming
+      to iPhone and iPad with Moonlight / Sunshine.</p>
+    </article>
+  </div>
+</section>
+
+<section id="ecosystem" class="container">
+  <h2>Ecosystem &amp; companion apps</h2>
+  <p class="lede">The Mac does the heavy lifting; the phone and tablet are how
+  you reach it from anywhere.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Companion app</th><th>Platforms</th><th>Host service</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Moonlight</strong></td><td>macOS, iOS, iPadOS</td><td>Sunshine</td><td>Low-latency remote desktop &amp; game streaming</td></tr>
+      <tr><td><strong>SwiftServer</strong></td><td>macOS, iOS, iPadOS</td><td>OpenSSH Server</td><td>System stats monitoring, Docker management, &amp; remote SSH</td></tr>
+      <tr><td><strong>Helmarr</strong></td><td>macOS, iOS, iPadOS</td><td>*Arr Docker stack</td><td>Media library management and content requests</td></tr>
+      <tr><td><strong>Conduit</strong></td><td>macOS, iOS, iPadOS</td><td>Open WebUI / Strata</td><td>Cross-device synced mobile &amp; desktop LLM chat interface</td></tr>
+      <tr><td><strong>Hermes Desktop</strong></td><td>macOS</td><td>Hermes Agent</td><td>Desktop client for agentic automation workflows</td></tr>
+      <tr><td><strong>HermesPilot</strong></td><td>iOS, iPadOS</td><td>Hermes Agent</td><td>Mobile control &amp; triggers for automation tasks</td></tr>
+      <tr><td><strong>Strata</strong></td><td>macOS</td><td>LLM</td><td>Local LLM engine with RAM and SSD cache for large models</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="architecture" class="container">
+  <h2>Hardware &amp; architecture</h2>
+  <p class="lede">One host node, pocket control. The reference layout from the README:</p>
+  <div class="grid">
+    <article class="card">
+      <h3>Primary Node / Server</h3>
+      <p class="spec">Mac mini / Mac Studio — M-series, 32GB+ unified memory,
+      NVMe / NAS · 24/7, sleep prevented</p>
+      <p>The always-on host: homelab services, local AI runtime, coding stack, and gaming.</p>
+    </article>
+    <article class="card">
+      <h3>Mobile Workstation</h3>
+      <p class="spec">MacBook Pro / MacBook Air · on demand</p>
+      <p>Local dev, portable AI testing, and an SSH/Tailscale client when you're away from the desk.</p>
+    </article>
+    <article class="card">
+      <h3>Pocket &amp; Tablet Control</h3>
+      <p class="spec">iPhone / iPad · always-on / mobile</p>
+      <p>Shortcuts, SSH, remote dashboards, Moonlight/Steam Link — control in your pocket.</p>
+    </article>
+  </div>
+  <pre class="diagram">[iPhone / iPad] ──(Tailscale / LAN)──► [macOS Host Node]
+                                           ├── Homelab Services (Containers, DNS, Backups, Media)
+                                           ├── Local AI Runtime (Unified Memory / MLX / Ollama)
+                                           ├── Coding Stack (Editors, Runtimes, CLI, Git)
+                                           └── Gaming (Native macOS, Translation Layers, Streaming)</pre>
+</section>
+
+<section id="platforms" class="container">
+  <h2>By platform</h2>
+  <div class="grid three">
+    <a class="platform" href="https://github.com/bAN0NYM0US/FruitLab/blob/main/macOS.md">
+      <h3>macOS</h3><p>The host node — services, AI, dev, and gaming.</p><span>Read macOS.md →</span>
+    </a>
+    <a class="platform" href="https://github.com/bAN0NYM0US/FruitLab/blob/main/iOS.md">
+      <h3>iOS</h3><p>Pocket control: monitoring, SSH, Moonlight, Shortcuts.</p><span>Read iOS.md →</span>
+    </a>
+    <a class="platform" href="https://github.com/bAN0NYM0US/FruitLab/blob/main/iPadOS.md">
+      <h3>iPadOS</h3><p>Tablet control: dashboards and remote sessions at a glance.</p><span>Read iPadOS.md →</span>
+    </a>
+  </div>
+  <p class="note">New here? Start with the <a href="https://github.com/bAN0NYM0US/FruitLab/wiki">FruitLab wiki</a>,
+  then the <a href="https://github.com/bAN0NYM0US/FruitLab#readme">README</a> app catalog
+  (Mac App Store, Homebrew CLI &amp; casks, standalone installers).</p>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <p class="foot-big">One Mac. Everywhere.</p>
+    <nav>
+      <a href="https://github.com/bAN0NYM0US/FruitLab">GitHub</a> ·
+      <a href="https://github.com/bAN0NYM0US/FruitLab/wiki">Wiki</a> ·
+      <a href="https://www.youtube.com/@frozennorthproductions">YouTube</a> ·
+      <a href="https://discord.gg/nW6XkHmd3W">Discord</a> ·
+      <a href="https://brew.sh/">Homebrew</a>
+    </nav>
+    <p class="fine">FruitLab is a documentation project by Ben Anonymous · Frozen North Productions.
+    Apple, macOS, iOS, and iPadOS are trademarks of Apple Inc. This site is not affiliated with Apple.</p>
+  </div>
+</footer>
+</body>
+</html>
